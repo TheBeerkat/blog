@@ -1,0 +1,8 @@
+[phases.install]
+cmds = ['bundle install']
+
+[phases.build]
+cmds = ['bundle exec jekyll build']
+
+[start]
+cmd = 'echo "Build Complete"'
