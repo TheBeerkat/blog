@@ -1,0 +1,16 @@
+# --- Jekyll Essentials ---
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# --- Ruby & Bundler ---
+vendor/
+.bundle/
+*.gem
+*.egg
+
+# --- Environment & Logs ---
+.env
+.env.test
+*.log
